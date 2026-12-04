@@ -1,0 +1,18 @@
+{
+  "name": "pingu-kart-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pingu Kart 3D - Arcade 3D kart racing game with HTML gameplay integration for Nuit de l'Info (KPS Challenge: Le pingouin prend la page !)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
